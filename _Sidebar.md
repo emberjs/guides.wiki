@@ -1,1 +1,1 @@
-Hi. This is mostly for the use of maintainers.
+This wiki is intended for maintainers.
